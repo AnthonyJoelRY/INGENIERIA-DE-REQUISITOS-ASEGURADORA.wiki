@@ -1,23 +1,15 @@
-# Diagramas de Caso de Uso
-
-## Descripción
-
-Los diagramas de caso de uso permiten representar la interacción entre los usuarios y el sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-Mediante estos diagramas se identifican los actores principales, las funcionalidades disponibles y la relación entre los usuarios y el sistema.
-
----
-
 # Actores del sistema
 
-Los actores representan las personas que interactúan con STAQ.
+Los actores representan los usuarios y sistemas que interactúan con STAQ durante el proceso de gestión de casos A&G.
 
 | Actor | Descripción |
 |------|-------------|
-| Analista de triaje | Usuario encargado de registrar, revisar y clasificar los casos A&G. |
-| Supervisor operativo | Usuario encargado de consultar estados, revisar avances y controlar tiempos del proceso. |
-| Equipo de calidad | Usuario encargado de revisar trazabilidad, historial y cumplimiento. |
-| Administrador | Usuario encargado de gestionar accesos y configuraciones del sistema. |
+| Analista de triaje | Usuario principal encargado de registrar, consultar, editar y derivar los casos recibidos. |
+| Supervisor operativo | Usuario encargado de supervisar casos, revisar alertas, controlar tiempos y realizar seguimiento operativo. |
+| Equipo de calidad | Encargado de revisar auditorías, historial de cambios y cumplimiento de los procesos establecidos. |
+| Administrador | Responsable de gestionar usuarios, permisos, reglas y configuraciones generales del sistema. |
+| Director médico | Usuario encargado de apoyar la revisión de información clínica cuando el caso lo requiere. |
+| Sistemas externos | Sistemas conectados con STAQ para enviar o recibir información necesaria del proceso. |
 
 ---
 
@@ -28,17 +20,25 @@ Este diagrama muestra las principales funcionalidades disponibles dentro del sis
 
 Las funciones principales representadas son:
 
-- Iniciar sesión.
-- Registrar casos A&G.
-- Clasificar casos.
+- Registrar, consultar y modificar casos A&G.
+- Derivar casos al área correspondiente.
+- Consolidar información recibida desde diferentes fuentes.
+- Adjuntar documentación clínica.
+- Realizar clasificación inicial del caso.
 - Detectar posibles duplicados.
-- Consultar estado de casos.
-- Revisar historial de acciones.
-- Administrar usuarios.
+- Validar la clasificación realizada.
+- Registrar justificación del triaje.
+- Consultar tableros operativos.
+- Generar alertas y seguimiento.
+- Revisar historial de cambios.
+- Exportar información de auditoría.
+- Administrar usuarios, roles y reglas del sistema.
 
 ## Imagen del diagrama
 
-<img width="3060" height="4163" alt="Diagrama Casos de Uso" src="https://github.com/user-attachments/assets/9d427124-fa34-4bca-8ae6-836b40d35ece" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9d427124-fa34-4bca-8ae6-836b40d35ece" alt="Diagrama Casos de Uso" width="900">
+</p>
 
 ---
 
@@ -56,15 +56,9 @@ Después de la clasificación, el caso puede ser asignado al área correspondien
 
 | Actor | Casos de uso relacionados |
 |------|---------------------------|
-| Analista de triaje | Registrar caso, clasificar caso, revisar información y derivar caso. |
-| Supervisor operativo | Consultar estado, revisar avance y controlar tiempos. |
-| Equipo de calidad | Revisar historial y generar seguimiento. |
-| Administrador | Gestionar usuarios y permisos. |
-
----
-
-# Beneficio del diagrama
-
-El diagrama permite comprender de manera visual cómo los usuarios interactúan con STAQ y qué responsabilidades tiene cada actor dentro del proceso.
-
-Además, ayuda a validar que las funcionalidades definidas cubren las necesidades principales identificadas en los requisitos.
+| Analista de triaje | Registrar caso, consultar caso, editar información, derivar caso, validar clasificación y justificar triaje. |
+| Supervisor operativo | Consultar tablero operativo, revisar alertas, reasignar casos y dar seguimiento. |
+| Equipo de calidad | Revisar historial de cambios y exportar información para auditoría. |
+| Administrador | Gestionar usuarios, roles, reglas de negocio y configuración del sistema. |
+| Director médico | Revisar información clínica relacionada con los casos. |
+| Sistemas externos | Enviar información para consolidación de datos y documentos asociados. |

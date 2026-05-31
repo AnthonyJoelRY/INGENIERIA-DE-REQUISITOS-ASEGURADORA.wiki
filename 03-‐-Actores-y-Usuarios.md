@@ -1,13 +1,3 @@
-# Actores y Usuarios
-
-## Descripción
-
-Esta sección identifica las personas, áreas y usuarios que participan o se relacionan con el sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-El objetivo es conocer quiénes utilizarán el sistema, qué necesidades tienen y cuál será su participación dentro del proyecto.
-
----
-
 # Interesados del proyecto
 
 Los interesados son las personas o áreas que tienen relación directa o indirecta con el desarrollo y funcionamiento del sistema.
@@ -65,10 +55,3 @@ La matriz RACI define la participación de cada rol dentro de las actividades pr
 | Aprobación de cambios | C | C | R | C | C | A |
 | Aceptación del sistema | A/R | R | C | I | C | I |
 
----
-
-# Resumen
-
-La identificación de actores permite conocer las necesidades de cada usuario y asegurar que el sistema STAQ entregue una solución adecuada para las áreas involucradas.
-
-Los usuarios principales son los analistas y supervisores, ya que interactúan directamente con la clasificación y seguimiento de casos A&G.

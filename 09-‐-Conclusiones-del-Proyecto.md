@@ -1,4 +1,12 @@
-# Resultado del análisis realizado
+<div align="center">
+
+# Conclusiones del Proyecto
+
+</div>
+
+---
+
+## Resultado del análisis realizado
 
 Durante el análisis del proyecto se identificó que el proceso actual de gestión inicial de casos A&G presenta varias dificultades debido al uso de actividades manuales y sistemas separados.
 
@@ -11,11 +19,11 @@ Entre los principales problemas encontrados están:
 - Falta de seguimiento centralizado.
 - Mayor dificultad para realizar auditorías.
 
-Estos problemas afectan tanto al personal interno como a la calidad del servicio entregado a afiliados y proveedores.
+> Estos problemas afectan tanto al personal interno como a la calidad del servicio entregado a afiliados y proveedores.
 
 ---
 
-# Solución propuesta
+## Solución propuesta
 
 Como solución se propone el desarrollo de **STAQ**, un sistema orientado a mejorar la etapa inicial de gestión de casos.
 
@@ -31,11 +39,11 @@ El sistema permite:
 
 ---
 
-# Relación entre Visión del Producto y ERS
+## Relación entre Visión del Producto y ERS
 
 La documentación del proyecto se construye utilizando dos enfoques principales:
 
-## Documento de Visión del Producto
+### Documento de Visión del Producto
 
 Define aspectos generales como:
 
@@ -46,7 +54,9 @@ Define aspectos generales como:
 - Beneficios del sistema.
 - Alcance inicial.
 
-## Especificación de Requisitos Software (ERS)
+---
+
+### Especificación de Requisitos Software (ERS)
 
 Define aspectos más detallados como:
 
@@ -58,11 +68,11 @@ Define aspectos más detallados como:
 - Historias de usuario.
 - Criterios de aceptación.
 
-Ambos documentos permiten mantener una visión completa del sistema desde la necesidad del negocio hasta las características que debe implementar la solución.
+> Ambos documentos permiten mantener una visión completa del sistema desde la necesidad del negocio hasta las características que debe implementar la solución.
 
 ---
 
-# Beneficios finales esperados
+## Beneficios finales esperados
 
 Con la implementación de STAQ se espera obtener:
 
@@ -76,7 +86,7 @@ Con la implementación de STAQ se espera obtener:
 
 ---
 
-# Importancia de la Ingeniería de Requisitos
+## Importancia de la Ingeniería de Requisitos
 
 La aplicación de Ingeniería de Requisitos permitió analizar correctamente las necesidades antes de construir el sistema.
 

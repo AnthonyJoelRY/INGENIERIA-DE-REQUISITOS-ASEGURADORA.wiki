@@ -1,12 +1,3 @@
-# Requisitos Funcionales e Historias de Usuario
-
-## Descripción
-
-En esta sección se presentan las funciones principales que debe cumplir el sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-Los requisitos funcionales describen las acciones que el sistema debe permitir realizar a los usuarios para mejorar la recepción, clasificación y seguimiento de los casos.
-
----
 
 # Requisitos funcionales
 
@@ -100,8 +91,3 @@ Para considerar correctamente definidos los requisitos se verifica que:
 - Posee un criterio de aceptación.
 - Está asociado con una necesidad del negocio.
 
----
-
-# Resumen
-
-Los requisitos funcionales definidos permiten que STAQ cubra las actividades principales del proceso A&G, reduciendo tareas manuales y mejorando la organización, seguimiento y control de los casos.

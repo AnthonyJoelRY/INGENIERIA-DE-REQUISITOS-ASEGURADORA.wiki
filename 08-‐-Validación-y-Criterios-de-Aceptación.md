@@ -1,13 +1,3 @@
-# Validación y Criterios de Aceptación
-
-## Descripción
-
-Esta sección define los criterios utilizados para comprobar que el sistema **STAQ - Sistema de Triaje Inteligente de A&G** cumple correctamente con las necesidades establecidas en los requisitos.
-
-La validación permite asegurar que las funcionalidades desarrolladas sean útiles para los usuarios y respondan al problema identificado dentro de la aseguradora.
-
----
-
 # Criterios generales de aceptación
 
 Para considerar exitoso el sistema se deben cumplir las siguientes condiciones:
@@ -96,11 +86,3 @@ Durante el desarrollo del sistema, cualquier cambio en los requisitos deberá se
 4. Aprobado antes de su implementación.
 
 Esto permite mantener el control del alcance y evitar modificaciones que afecten los objetivos principales del proyecto.
-
----
-
-# Resumen
-
-La validación permite confirmar que STAQ cumple con las funciones esperadas y que responde a las necesidades identificadas durante el análisis del problema.
-
-Cada requisito debe poder comprobarse mediante pruebas, garantizando un sistema funcional, seguro y alineado con los objetivos de la aseguradora.

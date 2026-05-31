@@ -1,5 +1,12 @@
+<div align="center">
 
-# Situación actual
+# Visión del Producto
+
+</div>
+
+---
+
+## Situación actual
 
 Actualmente, la aseguradora realiza gran parte del proceso de clasificación inicial de casos A&G de forma manual.
 
@@ -16,11 +23,13 @@ Esta forma de trabajo genera problemas como:
 
 ---
 
-# Necesidad del proyecto
+## Necesidad del proyecto
 
 La aseguradora necesita una solución que permita gestionar los casos A&G de una forma más rápida, organizada y confiable.
 
-STAQ permitirá apoyar el proceso mediante:
+> STAQ permitirá apoyar el proceso mediante una gestión más organizada, centralizada y con mayor trazabilidad de la información.
+
+Principales aportes:
 
 - Centralización de información.
 - Clasificación inicial de casos.
@@ -30,36 +39,36 @@ STAQ permitirá apoyar el proceso mediante:
 
 ---
 
-# Objetivos del negocio
+## Objetivos del negocio
 
 Los principales objetivos definidos para el proyecto son:
 
 | Código | Objetivo |
 |--------|----------|
-| OB-01 | Reducir el tiempo utilizado en la clasificación inicial de casos. |
-| OB-02 | Mejorar la precisión en la categorización de apelaciones, quejas y reclamaciones. |
-| OB-03 | Detectar casos duplicados o relacionados durante el registro. |
-| OB-04 | Reducir reprocesos ocasionados por una clasificación incorrecta. |
-| OB-05 | Permitir que los supervisores puedan consultar el estado de los casos. |
-| OB-06 | Mantener trazabilidad completa para auditorías y cumplimiento. |
+| **OB-01** | Reducir el tiempo utilizado en la clasificación inicial de casos. |
+| **OB-02** | Mejorar la precisión en la categorización de apelaciones, quejas y reclamaciones. |
+| **OB-03** | Detectar casos duplicados o relacionados durante el registro. |
+| **OB-04** | Reducir reprocesos ocasionados por una clasificación incorrecta. |
+| **OB-05** | Permitir que los supervisores puedan consultar el estado de los casos. |
+| **OB-06** | Mantener trazabilidad completa para auditorías y cumplimiento. |
 
 ---
 
-# Usuarios involucrados
+## Usuarios involucrados
 
 Los principales usuarios relacionados con STAQ son:
 
 | Usuario | Participación dentro del sistema |
 |---------|----------------------------------|
-| Analista de triaje | Utiliza el sistema diariamente para revisar y clasificar casos. |
-| Supervisor operativo | Controla el avance del proceso y revisa indicadores. |
-| Equipo de cumplimiento | Verifica trazabilidad y cumplimiento de normas internas. |
-| Equipo técnico | Mantiene el funcionamiento del sistema. |
-| Administrador | Gestiona configuraciones, usuarios y permisos. |
+| **Analista de triaje** | Utiliza el sistema diariamente para revisar y clasificar casos. |
+| **Supervisor operativo** | Controla el avance del proceso y revisa indicadores. |
+| **Equipo de cumplimiento** | Verifica trazabilidad y cumplimiento de normas internas. |
+| **Equipo técnico** | Mantiene el funcionamiento del sistema. |
+| **Administrador** | Gestiona configuraciones, usuarios y permisos. |
 
 ---
 
-# Beneficios esperados
+## Beneficios esperados
 
 La implementación del sistema permitirá:
 
@@ -73,7 +82,7 @@ La implementación del sistema permitirá:
 
 ---
 
-# Diferencia con el proceso actual
+## Diferencia con el proceso actual
 
 | Proceso actual | Con STAQ |
 |---------------|----------|

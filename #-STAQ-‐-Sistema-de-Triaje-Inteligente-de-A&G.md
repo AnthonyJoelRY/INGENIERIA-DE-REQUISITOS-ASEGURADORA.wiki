@@ -87,14 +87,3 @@ La documentación del proyecto se divide en:
 8. Seguridad y Cumplimiento
 9. Validación del Sistema
 
----
-
-# Información del proyecto
-
-| Elemento | Información |
-|---------|-------------|
-| Proyecto | STAQ - Sistema de Triaje Inteligente A&G |
-| Organización | Aseguradora de Salud |
-| Versión | 1.0 |
-| Estado | Borrador |
-| Clasificación | Confidencial |

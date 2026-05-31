@@ -1,12 +1,3 @@
-# Visión del Producto
-
-## Propósito
-
-El objetivo de este apartado es describir la visión general del sistema **STAQ - Sistema de Triaje Inteligente de A&G**, explicando la necesidad del proyecto, los usuarios principales y los beneficios esperados.
-
-El sistema busca mejorar el proceso inicial de gestión de apelaciones, quejas y reclamaciones dentro de una aseguradora de salud, reduciendo actividades manuales y facilitando el seguimiento de los casos.
-
----
 
 # Situación actual
 
@@ -91,9 +82,3 @@ La implementación del sistema permitirá:
 | Dificultad para encontrar duplicados. | Identificación de posibles casos repetidos. |
 | Poco seguimiento del estado del caso. | Consulta del avance del proceso. |
 | Auditorías más complejas. | Registro de acciones realizadas. |
-
----
-
-# Resumen de la visión
-
-STAQ busca convertirse en una herramienta de apoyo para la gestión inicial de casos A&G, permitiendo que los usuarios puedan trabajar con información más organizada, reducir tareas repetitivas y mejorar el control del proceso dentro de la aseguradora.

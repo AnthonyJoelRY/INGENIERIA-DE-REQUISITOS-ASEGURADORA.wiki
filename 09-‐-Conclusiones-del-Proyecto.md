@@ -1,13 +1,3 @@
-# Conclusiones del Proyecto
-
-## Descripción
-
-Esta sección presenta un resumen final del proyecto **STAQ - Sistema de Triaje Inteligente de Apelaciones, Quejas y Reclamaciones (A&G)**.
-
-La documentación desarrollada integra la visión del producto y la especificación de requisitos del sistema, permitiendo comprender el problema, la solución propuesta, los usuarios involucrados y las funcionalidades necesarias.
-
----
-
 # Resultado del análisis realizado
 
 Durante el análisis del proyecto se identificó que el proceso actual de gestión inicial de casos A&G presenta varias dificultades debido al uso de actividades manuales y sistemas separados.
@@ -97,11 +87,3 @@ Gracias a este proceso fue posible:
 - Establecer límites del sistema.
 - Determinar criterios para validar el producto.
 - Reducir riesgos durante el desarrollo.
-
----
-
-# Conclusión general
-
-El proyecto STAQ representa una solución enfocada en mejorar la eficiencia y organización del proceso de Apelaciones, Quejas y Reclamaciones dentro de una aseguradora de salud.
-
-La integración del Documento de Visión y la ERS permite contar con una base clara para el desarrollo del sistema, asegurando que las funcionalidades respondan a las necesidades reales de los usuarios y del negocio.

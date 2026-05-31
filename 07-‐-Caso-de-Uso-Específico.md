@@ -1,13 +1,3 @@
-# Caso de Uso Específico
-
-## Descripción
-
-En esta sección se presenta el detalle de uno de los casos de uso principales del sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-El caso seleccionado corresponde al registro y clasificación inicial de un caso A&G, ya que representa una de las funcionalidades principales del sistema.
-
----
-
 # CU-001 Registro y Clasificación de Caso A&G
 
 ## Información general

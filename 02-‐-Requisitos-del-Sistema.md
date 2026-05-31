@@ -1,12 +1,3 @@
-# Requisitos del Sistema
-
-## Descripción
-
-Esta sección contiene los principales requisitos definidos para el sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-Los requisitos permiten identificar las funciones que debe realizar el sistema, las características de calidad necesarias y las condiciones que debe cumplir para funcionar correctamente dentro de la aseguradora.
-
----
 
 # Requisitos funcionales
 
@@ -100,9 +91,3 @@ Para asegurar el correcto funcionamiento, el sistema deberá contar con:
 - Ambiente de pruebas.
 - Ambiente de producción.
 - Registro y monitoreo de errores.
-
----
-
-# Resumen
-
-Los requisitos definidos buscan garantizar que STAQ permita gestionar los casos A&G de forma organizada, segura y eficiente, manteniendo control sobre la información y facilitando el trabajo de los usuarios.

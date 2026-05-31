@@ -1,13 +1,3 @@
-# Seguridad, Privacidad y Operación
-
-## Descripción
-
-Esta sección define los aspectos relacionados con la protección de información, control de acceso, auditoría y funcionamiento del sistema **STAQ - Sistema de Triaje Inteligente de A&G**.
-
-Debido a que el sistema trabaja con información relacionada con afiliados, proveedores y casos de salud, es necesario garantizar la seguridad y el manejo adecuado de los datos.
-
----
-
 # Seguridad del sistema
 
 El sistema debe contar con mecanismos que permitan proteger la información y evitar accesos no autorizados.
@@ -100,8 +90,3 @@ El sistema deberá contar con:
 - Corrección de errores.
 - Mejoras futuras según las necesidades del negocio.
 
----
-
-# Resumen
-
-La seguridad y operación del sistema permiten garantizar que STAQ pueda trabajar con información sensible de manera controlada, manteniendo disponibilidad, privacidad y seguimiento de las acciones realizadas.

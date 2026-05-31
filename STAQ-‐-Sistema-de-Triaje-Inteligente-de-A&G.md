@@ -1,4 +1,12 @@
+<div align="center">
+
 # STAQ - Sistema de Triaje Inteligente de A&G
+
+**Documentación principal del proyecto**
+
+</div>
+
+---
 
 ## Descripción general
 
@@ -12,7 +20,7 @@ El objetivo principal de STAQ es facilitar el trabajo de los usuarios mediante u
 
 ---
 
-# Problema identificado
+## Problema identificado
 
 La gestión actual de casos A&G depende de procesos manuales donde los analistas deben revisar información en diferentes fuentes antes de clasificar cada caso.
 
@@ -27,7 +35,7 @@ Esto ocasiona:
 
 ---
 
-# Objetivo del sistema
+## Objetivo del sistema
 
 El sistema busca optimizar el proceso inicial de triaje de casos A&G mediante una plataforma que permita:
 
@@ -41,20 +49,20 @@ El sistema busca optimizar el proceso inicial de triaje de casos A&G mediante un
 
 ---
 
-# Usuarios principales
+## Usuarios principales
 
 | Usuario | Descripción |
 |---------|-------------|
-| Analista de triaje | Usuario encargado de revisar, clasificar y derivar casos A&G. |
-| Supervisor operativo | Realiza seguimiento de casos y controla tiempos de atención. |
-| Equipo de calidad y cumplimiento | Consulta información para auditorías y control del proceso. |
-| Administrador | Gestiona usuarios, permisos y configuraciones generales. |
+| **Analista de triaje** | Usuario encargado de revisar, clasificar y derivar casos A&G. |
+| **Supervisor operativo** | Realiza seguimiento de casos y controla tiempos de atención. |
+| **Equipo de calidad y cumplimiento** | Consulta información para auditorías y control del proceso. |
+| **Administrador** | Gestiona usuarios, permisos y configuraciones generales. |
 
 ---
 
-# Alcance general
+## Alcance general
 
-## Incluye
+### Incluye
 
 - Registro de apelaciones, quejas y reclamaciones.
 - Clasificación inicial de casos.
@@ -63,7 +71,7 @@ El sistema busca optimizar el proceso inicial de triaje de casos A&G mediante un
 - Historial y trazabilidad.
 - Gestión de usuarios y permisos.
 
-## No incluye
+### No incluye
 
 - Resolución definitiva de reclamaciones.
 - Procesos financieros o pagos.
@@ -73,7 +81,7 @@ El sistema busca optimizar el proceso inicial de triaje de casos A&G mediante un
 
 ---
 
-# Documentación de la Wiki
+## Documentación de la Wiki
 
 La documentación del proyecto se divide en:
 
@@ -86,4 +94,3 @@ La documentación del proyecto se divide en:
 7. Caso de Uso Específico
 8. Seguridad y Cumplimiento
 9. Validación del Sistema
-

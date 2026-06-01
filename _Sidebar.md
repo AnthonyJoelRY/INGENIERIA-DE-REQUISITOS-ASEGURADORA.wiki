@@ -14,7 +14,7 @@
 
 ### Modelado y Diseño
 * **[06 - Diagramas de Caso de Uso](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/06-‐-Diagramas-de-Caso-de-Uso)**
-* **[07 - Caso de Uso Específico](07---Caso-de-Uso-Específico)**
+* **[07 - Caso de Uso Específico](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/07-‐-Caso-de-Uso-Específico)**
 
 ---
 

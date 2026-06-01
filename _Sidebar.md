@@ -5,7 +5,7 @@
 ---
 
 ### Especificaciones
-* **[01 - Visión del Producto](01---Visión-del-Producto)**
+* **[01 - Visión del Producto](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/01-‐-Visión-del-Producto)**
 * **[02 - Requisitos del Sistema](02---Requisitos-del-Sistema)**
 * **[03 - Actores y Usuarios](03---Actores-y-Usuarios)**
 * **[04 - Requisitos Funcionales e Historias](04---Requisitos-Funcionales-e-Histori...)**

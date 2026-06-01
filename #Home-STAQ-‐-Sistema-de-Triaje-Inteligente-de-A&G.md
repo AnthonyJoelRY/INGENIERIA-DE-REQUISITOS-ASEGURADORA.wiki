@@ -1,6 +1,6 @@
 <div align="center">
 
-# Home STAQ - Sistema de Triaje Inteligente de A&G
+# STAQ - Sistema de Triaje Inteligente de A&G
 
 **Documentación principal del proyecto**
 

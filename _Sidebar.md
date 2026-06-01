@@ -19,6 +19,6 @@
 ---
 
 ### Calidad y Cierre
-* **[https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/05-‐-Seguridad-Privacidad-y-Operación)**
+* **[05 - Seguridad Privacidad y Operación](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/05-‐-Seguridad-Privacidad-y-Operación)**
 * **[08 - Validación y Criterios de Aceptación](08---Validación-y-Criterios-de-Aceptac...)**
 * **[09 - Conclusiones del Proyecto](09---Conclusiones-del-Proyecto)**

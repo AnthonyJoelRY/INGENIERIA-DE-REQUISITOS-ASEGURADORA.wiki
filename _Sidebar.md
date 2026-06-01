@@ -1,0 +1,24 @@
+### Navegación del Proyecto
+
+* **[Inicio](STAQ---Sistema-de-Triaje-Inteligente-de-A&G)**
+
+---
+
+### Especificaciones
+* **[01 - Visión del Producto](01---Visión-del-Producto)**
+* **[02 - Requisitos del Sistema](02---Requisitos-del-Sistema)**
+* **[03 - Actores y Usuarios](03---Actores-y-Usuarios)**
+* **[04 - Requisitos Funcionales e Historias](04---Requisitos-Funcionales-e-Histori...)**
+
+---
+
+### Modelado y Diseño
+* **[06 - Diagramas de Caso de Uso](06---Diagramas-de-Caso-de-Uso)**
+* **[07 - Caso de Uso Específico](07---Caso-de-Uso-Específico)**
+
+---
+
+### Calidad y Cierre
+* **[05 - Seguridad Privacidad y Operación](05---Seguridad-Privacidad-y-Operación)**
+* **[08 - Validación y Criterios de Aceptación](08---Validación-y-Criterios-de-Aceptac...)**
+* **[09 - Conclusiones del Proyecto](09---Conclusiones-del-Proyecto)**

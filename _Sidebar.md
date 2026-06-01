@@ -1,6 +1,6 @@
 ### Navegación del Proyecto
 
-* **[Inicio](STAQ---Sistema-de-Triaje-Inteligente-de-A&G)**
+* **[Inicio](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki)**
 
 ---
 

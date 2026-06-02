@@ -3,19 +3,6 @@
 **STAQ — Sistema de Triaje Inteligente de A&G**
 HealthFirst Assurance Group / Cognizant · Dirección de Operaciones A&G
 
----
-
-| Campo | Valor |
-|-------|-------|
-| **Proyecto** | STAQ — Sistema de Triaje Inteligente de A&G |
-| **Versión** | 1.0 |
-| **Fecha** | 01/06/2026 |
-| **Responsable (BA)** | Josué Pardo y Anthony Romero |
-| **Organización** | HealthFirst Assurance Group (Cliente) / Cognizant (Proveedor) |
-| **Estado** | Borrador |
-| **Clasificación** | Confidencial |
-
----
 
 ## 1. Seguridad del sistema
 

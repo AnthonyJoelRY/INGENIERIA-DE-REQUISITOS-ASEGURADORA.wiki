@@ -185,20 +185,4 @@ STAQ es una aplicación web interna que opera sobre la infraestructura corporati
 | **R-04** | Sin almacenamiento de datos sensibles fuera del perímetro controlado. |
 | **R-07** | Reglas y SLAs actualizables por administrador funcional sin modificar código fuente. |
 
----
-
-## 10. Documentación de la wiki
-
-| N. | Página | Descripción |
-|----|--------|-------------|
-| 1 | [[Visión del Producto](https://claude.ai/chat/Vision_Producto_STAQ.md)](./Vision_Producto_STAQ.md) | Situación actual, declaración del problema, objetivos de negocio, stakeholders, características principales, restricciones, riesgos y criterios de éxito. |
-| 2 | [[Requisitos del Sistema](https://claude.ai/chat/Requisitos_Sistema_STAQ.md)](./Requisitos_Sistema_STAQ.md) | Requisitos funcionales, no funcionales, de datos, de interfaz, reglas de negocio, requisitos de seguridad y operación. |
-| 3 | [[Actores y Usuarios](https://claude.ai/chat/Actores_Usuarios_STAQ.md)](./Actores_Usuarios_STAQ.md) | Registro de interesados, actores del sistema, clases de usuarios, perfiles, necesidades y matriz RACI. |
-| 4 | [[Requisitos Funcionales e Historias de Usuario](https://claude.ai/chat/RF_RNF_HU_STAQ.md)](./RF_RNF_HU_STAQ.md) | Detalle completo de los 19 RF, 25 RNF, 18 historias de usuario y matriz de trazabilidad. |
-| 5 | [[Especificación de Casos de Uso](https://claude.ai/chat/Especificacion_Casos_Uso_STAQ.md)](./Especificacion_Casos_Uso_STAQ.md) | Especificación detallada de los 19 casos de uso (CU-001 al CU-019) con flujos, excepciones y criterios de aceptación. |
-| 6 | [[CU-001 Caso de Uso Específico](https://claude.ai/chat/CU001_Registro_Clasificacion_STAQ.md)](./CU001_Registro_Clasificacion_STAQ.md) | Especificación completa del caso de uso principal: registro y clasificación de casos A&G. |
-| 7 | [[Seguridad, Privacidad y Operación](https://claude.ai/chat/Seguridad_Privacidad_Operacion_STAQ.md)](./Seguridad_Privacidad_Operacion_STAQ.md) | Requisitos de seguridad, gestión de datos personales, roles y permisos, auditoría, cumplimiento normativo, ambientes y soporte. |
-
----
-
 > **Estándares de referencia:** IEEE Std 830-1998 · ISO/IEC/IEEE 29148:2018 · ISO/IEC 25010:2023 · BABOK v3 (IIBA, 2015) · Wiegers & Beatty (2013) · Gottesdiener (2005)

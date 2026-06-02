@@ -8,21 +8,6 @@ HealthFirst Assurance Group / Cognizant · Dirección de Operaciones A&G
 
 ---
 
-| Campo | Valor |
-|-------|-------|
-| **Proyecto** | STAQ — Sistema de Triaje Inteligente de A&G |
-| **Versión** | 1.0 |
-| **Fecha** | 01/06/2026 |
-| **Responsable (BA)** | Josué Pardo y Anthony Romero |
-| **Organización** | HealthFirst Assurance Group (Cliente) / Cognizant (Proveedor) |
-| **Estado** | Borrador |
-| **Clasificación** | Confidencial |
-
----
-
-
----
-
 ## 1. Interesados del proyecto
 
 Los interesados son las personas, grupos o áreas que tienen relación directa o indirecta con el desarrollo, implementación y funcionamiento del sistema STAQ. Se clasifican según su nivel de influencia sobre el proyecto y su interés en los resultados.

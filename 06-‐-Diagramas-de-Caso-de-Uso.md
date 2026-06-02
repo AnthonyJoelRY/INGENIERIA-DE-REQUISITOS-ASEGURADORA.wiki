@@ -46,7 +46,7 @@ Las funciones principales representadas son:
 ## Imagen del diagrama
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9d427124-fa34-4bca-8ae6-836b40d35ece" alt="Diagrama Casos de Uso" width="850">
+  <img width="816" height="1169" alt="Diagrama General" src="https://github.com/user-attachments/assets/69d831ee-7bed-434b-9794-475e97a920f9" />
 </p>
 
 ---
@@ -85,7 +85,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-001 — Registrar caso A&G
 
 <p align="center">
-  <img width="948" height="613" alt="image" src="https://github.com/user-attachments/assets/c021c1d3-2024-45be-9d94-c749e5de4705" />
+  <img width="677" height="358" alt="CU-001 — Registrar caso A G" src="https://github.com/user-attachments/assets/929e5149-1540-48b9-bdab-fc24ebf2d371" />
 </p>
 
 ---
@@ -93,7 +93,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-002 — Consultar y buscar casos
 
 <p align="center">
-   <img width="950" height="639" alt="image" src="https://github.com/user-attachments/assets/b5bbb112-0989-4ce9-89cf-6de29009ee49" />
+   <img width="578" height="459" alt=" CU-002 — Consultar y buscar casos" src="https://github.com/user-attachments/assets/a55463d1-7209-47a7-b47a-3311a99fcf9e" />
 </p>
 
 ---
@@ -101,7 +101,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-003 — Editar y actualizar caso
 
 <p align="center">
-   <img width="1058" height="690" alt="image" src="https://github.com/user-attachments/assets/ec0c3bf9-8567-4a9e-8e40-69ebdf5f154d" />
+   <img width="672" height="490" alt="CU-003 — Editar y actualizar caso" src="https://github.com/user-attachments/assets/1153d5ee-291c-4cb6-b2f0-7ac239cf077b" />
 </p>
 
 ---
@@ -109,7 +109,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-004 — Derivar caso al área correspondiente
 
 <p align="center">
-   <img width="1060" height="739" alt="image" src="https://github.com/user-attachments/assets/2e8e793d-623e-49d1-8ede-71af98bd3a15" />
+   <img width="788" height="596" alt="CU-004 — Derivar caso al área correspondiente" src="https://github.com/user-attachments/assets/81290eec-0f6f-480a-ab60-e38fa9d81663" />
 </p>
 
 ---
@@ -119,7 +119,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-005 — Clasificar caso automáticamente
 
 <p align="center">
-   <img width="1032" height="741" alt="image" src="https://github.com/user-attachments/assets/79fe7de7-385e-499b-9f96-1b51434c2444" />
+   <img width="807" height="596" alt="CU-005 — Clasificar caso automáticamente" src="https://github.com/user-attachments/assets/275e15af-1bfa-4b98-b754-874c11cc5c95" />
 </p>
 
 ---
@@ -127,7 +127,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-006 — Validar / corregir clasificación
 
 <p align="center">
-  <img width="1034" height="651" alt="image" src="https://github.com/user-attachments/assets/a47e33b0-c4de-4f75-b4ee-bf07b4a3ae34" />
+  <img width="930" height="592" alt="CU-006 — Validar _ corregir clasificación" src="https://github.com/user-attachments/assets/59d6a9b7-c1e5-4208-b977-695d44eeaa2e" />
 </p>
 
 ---
@@ -135,7 +135,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-007 — Detectar casos duplicados o relacionados
 
 <p align="center">
-  <img width="1069" height="658" alt="image" src="https://github.com/user-attachments/assets/1b476efc-f7bf-4a49-8a01-4c3421255e8a" />
+  <img width="909" height="549" alt="CU-007 — Detectar casos duplicados o relacionados" src="https://github.com/user-attachments/assets/73fc104a-b502-4abd-b577-406bc926ce91" />
 </p>
 
 ---
@@ -143,7 +143,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-008 — Registrar justificación de triaje
 
 <p align="center">
-  <img width="1070" height="654" alt="image" src="https://github.com/user-attachments/assets/0da851f1-a87d-4dc8-a5e3-c6b7c4a12c1d" />
+  <img width="709" height="513" alt="CU-008 — Registrar justificación de triaje" src="https://github.com/user-attachments/assets/bd91c387-5679-4148-a3b1-8a5a671ccb92" />
 </p>
 
 ---
@@ -153,7 +153,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-009 — Visualizar estado y tablero operativo
 
 <p align="center">
-  <img width="1090" height="660" alt="image" src="https://github.com/user-attachments/assets/d07b3abb-d722-4622-9272-10b324b82551" />
+  <img width="859" height="487" alt="CU-009 — Visualizar estado y tablero operativo" src="https://github.com/user-attachments/assets/7e4dc7df-dfd9-49d8-9a9c-e939845931e0" />
 </p>
 
 ---
@@ -161,7 +161,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-010 — Gestionar alertas de SLA y criticidad
 
 <p align="center">
-  <img width="1085" height="600" alt="image" src="https://github.com/user-attachments/assets/11fc9d02-dfa4-46a9-ad00-91a5cdf2f485" />
+  <img width="1017" height="580" alt="CU-010 — Gestionar alertas de SLA y criticidad " src="https://github.com/user-attachments/assets/4b85a050-73f6-4a06-865c-20f13b9a3934" />
 </p>
 
 ---
@@ -169,7 +169,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-011 — Reasignar caso
 
 <p align="center">
-  <img width="1081" height="652" alt="image" src="https://github.com/user-attachments/assets/301d04c9-72ff-4885-b98f-0afa8027071c" />
+  <img width="830" height="471" alt="CU-011 — Reasignar caso " src="https://github.com/user-attachments/assets/2cbaa619-2e39-4fba-b7c7-630b374a1450" />
 </p>
 
 ---
@@ -177,7 +177,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-012 — Gestionar caso en espera (bloqueo)
 
 <p align="center">
-  <img width="1082" height="635" alt="image" src="https://github.com/user-attachments/assets/924af9ea-85ba-4d84-989f-3a49d23c038f" />
+  <img width="797" height="464" alt="CU-012 — Gestionar caso en espera" src="https://github.com/user-attachments/assets/ecbbd194-2cff-4d7a-aabf-03e1efa3399d" />
 </p>
 
 ---
@@ -187,7 +187,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-013 — Consultar historial de cambios
 
 <p align="center">
-  <img width="1107" height="617" alt="image" src="https://github.com/user-attachments/assets/a5f08d20-e99c-43a7-8978-d25376c69fb2" />
+  <img width="816" height="494" alt="CU-013 — Consultar historial de cambios " src="https://github.com/user-attachments/assets/f565181e-80ea-44c0-aeca-f2c22095e001" />
 </p>
 
 ---
@@ -195,7 +195,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-014 — Exportar trazas de auditoría
 
 <p align="center">
-  <img width="1112" height="625" alt="image" src="https://github.com/user-attachments/assets/fce405aa-69e3-45f2-bb2b-99af93c4b3d3" />
+  <img width="891" height="426" alt="CU-014 — Exportar trazas de auditoría " src="https://github.com/user-attachments/assets/cb9281ce-fb7b-4257-8cf8-81a2ab07c053" />
 </p>
 
 ---
@@ -205,7 +205,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-015 — Administrar usuarios y roles (RBAC)
 
 <p align="center">
-  <img width="1057" height="617" alt="image" src="https://github.com/user-attachments/assets/e533a2da-a92e-46e9-84a9-fec58835847a" />
+  <img width="888" height="515" alt="CU-015 — Administrar usuarios y roles " src="https://github.com/user-attachments/assets/4fc4db93-7e95-423c-8329-ed6401c815d4" />
 </p>
 
 ---
@@ -213,7 +213,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-016 — Configurar reglas de negocio y SLAs
 
 <p align="center">
-  <img width="1067" height="661" alt="image" src="https://github.com/user-attachments/assets/673d64f6-9897-4df2-b261-772f30db2306" />
+  <img width="986" height="503" alt="CU-016 — Configurar reglas de negocio y SLAs " src="https://github.com/user-attachments/assets/9ca28603-efce-4b1d-9995-eda6678b1707" />
 </p>
 
 ---
@@ -221,7 +221,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-017 — Autenticar usuario (Login / SSO)
 
 <p align="center">
-  <img width="1115" height="590" alt="image" src="https://github.com/user-attachments/assets/45556d69-1cec-47b6-924d-240dc9382fbb" />
+  <img width="923" height="498" alt="CU-017 — Autenticar usuario (Login _ SSO) " src="https://github.com/user-attachments/assets/52de556d-ab6c-4d6d-8421-3fc6c18f9e9c" />
 </p>
 
 ---
@@ -231,7 +231,7 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-018 — Consolidar datos desde sistemas externos
 
 <p align="center">
-  <img width="1115" height="680" alt="image" src="https://github.com/user-attachments/assets/3d9a74cc-59d5-40ee-842e-243460d90197" />
+  <img width="839" height="569" alt="CU-018 — Consolidar datos desde sistemas externos " src="https://github.com/user-attachments/assets/ce302f43-53a0-41e3-9938-4213e8876e3c" />
 </p>
 
 ---
@@ -239,5 +239,5 @@ Los siguientes diagramas muestran de manera individual los procesos principales 
 ### CU-019 — Visualizar adjuntos clínicos
 
 <p align="center">
-  <img width="1161" height="534" alt="image" src="https://github.com/user-attachments/assets/16dd40b0-2baf-4815-823a-26a1bbab755f" />
+  <img width="950" height="460" alt="CU-019 — Visualizar adjuntos clínicos " src="https://github.com/user-attachments/assets/0315ceb1-f895-4bdc-a566-90e3fc0eb8f3" />
 </p>

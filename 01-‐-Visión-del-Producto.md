@@ -5,20 +5,6 @@ HealthFirst Assurance Group / Cognizant · Dirección de Operaciones A&G
 
 </div>
 
----
-
-| Campo | Valor |
-|-------|-------|
-| **Proyecto** | STAQ — Sistema de Triaje Inteligente de A&G |
-| **Versión** | 1.1 |
-| **Fecha** | 29/04/2026 |
-| **Responsable (BA)** | Josué Pardo y Anthony Romero |
-| **Patrocinador** | Dirección de Operaciones A&G |
-| **Organización** | HealthFirst Assurance Group (Cliente) / Cognizant (Proveedor) |
-| **Estado** | Borrador |
-| **Clasificación** | Confidencial |
-
----
 
 
 ---

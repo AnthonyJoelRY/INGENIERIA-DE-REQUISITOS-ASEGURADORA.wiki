@@ -1,22 +1,8 @@
+
 # STAQ — Sistema de Triaje Inteligente de A&G
 
 **Documentación principal del proyecto**
 HealthFirst Assurance Group / Cognizant · Dirección de Operaciones A&G
-
----
-
-| Campo | Valor |
-|-------|-------|
-| **Proyecto** | STAQ — Sistema de Triaje Inteligente de A&G |
-| **Versión** | 1.1 |
-| **Fecha** | 01/06/2026 |
-| **Responsable (BA)** | Josué Pardo y Anthony Romero |
-| **Patrocinador** | Dirección de Operaciones A&G — HealthFirst Assurance Group |
-| **Proveedor tecnológico** | Cognizant |
-| **Estado** | Borrador |
-| **Clasificación** | Confidencial |
-
----
 
 ---
 
@@ -81,17 +67,38 @@ Para lograrlo, el sistema permite:
 
 ---
 
-## 5. Diagrama de contexto
+## 5. Árbol de características
+
+El árbol de características organiza todas las capacidades del sistema STAQ en una jerarquía de tres niveles: área funcional, característica principal y sub-características que la componen.
+
+
+<img width="1945" height="1040" alt="image" src="https://github.com/user-attachments/assets/acaf40d4-4dc8-4b92-8218-d5fbd2d42752" />
+
+
+### Resumen por área funcional
+
+| Area | Caracteristicas | Sub-caracteristicas | Prioridad |
+|------|:---------------:|:-------------------:|:---------:|
+| Gestión de Casos | 4 | 19 | Alta |
+| Clasificación y Triaje | 3 | 14 | Alta |
+| Derivación y Asignación | 2 | 8 | Alta |
+| Seguimiento Operativo | 2 | 9 | Alta |
+| Trazabilidad y Auditoría | 2 | 9 | Alta |
+| Seguridad y Acceso | 2 | 9 | Alta |
+| Configuración y Administración | 2 | 8 | Media |
+| Interfaz y Visualización | 2 | 8 | Media |
+| **Total** | **19** | **84** | |
+
+---
+
+## 6. Diagrama de contexto
 
 El diagrama de contexto muestra el sistema STAQ como una unidad y sus interacciones con los actores externos e internos que lo rodean.
 
 ### Imagen del diagrama
 
-> Insertar aquí el diagrama de contexto del sistema STAQ.
+<img width="1153" height="876" alt="image" src="https://github.com/user-attachments/assets/9dfe4b7a-8be2-41c6-95b4-e2c65afd7c32" />
 
-```
-[Pegar imagen del diagrama de contexto aquí]
-```
 
 ### Descripción de las interacciones
 
@@ -111,7 +118,7 @@ El diagrama de contexto muestra el sistema STAQ como una unidad y sus interaccio
 
 ---
 
-## 6. Usuarios principales
+## 7. Usuarios principales
 
 | Usuario | Rol en el sistema | Frecuencia de uso |
 |---------|-------------------|:-----------------:|
@@ -123,11 +130,11 @@ El diagrama de contexto muestra el sistema STAQ como una unidad y sus interaccio
 
 ---
 
-## 7. Alcance general
+## 8. Alcance general
 
 ### Dentro del alcance
 
-| Capacidad | Descripción |
+| Capacidad | Descripcion |
 |-----------|-------------|
 | Recepción multicanal | Registro de casos desde portal, correo, teléfono y formulario físico. |
 | Consolidación de información | Integración automática desde Core Pólizas, EHR y gestión documental. |
@@ -153,20 +160,20 @@ El diagrama de contexto muestra el sistema STAQ como una unidad y sus interaccio
 
 ---
 
-## 8. Arquitectura de alto nivel
+## 9. Arquitectura de alto nivel
 
 STAQ es una aplicación web interna que opera sobre la infraestructura corporativa de HealthFirst Assurance Group. Se integra con los sistemas existentes mediante APIs y conectores definidos por el equipo de TI interno.
 
-| Componente | Descripción |
+| Componente | Descripcion |
 |------------|-------------|
 | **Interfaz web** | Aplicación web accesible desde Chrome, Firefox y Edge sin instalación adicional. Resolución mínima 1366×768 px. |
-| **Motor de clasificación** | Componente interno que evalúa reglas de negocio y NLP para asignar categoría, subcategoría, prioridad y nivel de confiabilidad a los casos. |
+| **Motor de clasificación** | Componente que evalúa reglas de negocio y NLP para asignar categoría, subcategoría, prioridad y nivel de confiabilidad. |
 | **Motor de detección de duplicados** | Componente que calcula similitud semántica para identificar casos duplicados o relacionados al momento del registro. |
 | **Motor de alertas de SLA** | Componente que monitorea vencimientos de SLA y genera alertas preventivas para el supervisor operativo. |
 | **Worker de integración** | Proceso automatizado que consolida datos desde Core Pólizas y Sistema EHR al registrar o actualizar un caso. |
 | **DB Auditoría Inmutable** | Repositorio de registro cronológico e inmutable de todas las acciones auditables del sistema. |
 | **Capa de integraciones** | Conectores con Core Pólizas (API REST), Sistema EHR (SOAP/REST), LDAP/AD (LDAP) y Correo Exchange (IMAP). |
-| **Seguridad** | Autenticación SSO con LDAP/AD, control de acceso RBAC, cifrado TLS v1.3 en tránsito y cifrado en reposo de datos sensibles. |
+| **Seguridad** | Autenticación SSO con LDAP/AD, control de acceso RBAC, cifrado TLS v1.3 en tránsito y cifrado en reposo. |
 
 ### Restricciones técnicas principales
 
@@ -179,6 +186,18 @@ STAQ es una aplicación web interna que opera sobre la infraestructura corporati
 | **R-07** | Reglas y SLAs actualizables por administrador funcional sin modificar código fuente. |
 
 ---
+
+## 10. Documentación de la wiki
+
+| N. | Página | Descripción |
+|----|--------|-------------|
+| 1 | [[Visión del Producto](https://claude.ai/chat/Vision_Producto_STAQ.md)](./Vision_Producto_STAQ.md) | Situación actual, declaración del problema, objetivos de negocio, stakeholders, características principales, restricciones, riesgos y criterios de éxito. |
+| 2 | [[Requisitos del Sistema](https://claude.ai/chat/Requisitos_Sistema_STAQ.md)](./Requisitos_Sistema_STAQ.md) | Requisitos funcionales, no funcionales, de datos, de interfaz, reglas de negocio, requisitos de seguridad y operación. |
+| 3 | [[Actores y Usuarios](https://claude.ai/chat/Actores_Usuarios_STAQ.md)](./Actores_Usuarios_STAQ.md) | Registro de interesados, actores del sistema, clases de usuarios, perfiles, necesidades y matriz RACI. |
+| 4 | [[Requisitos Funcionales e Historias de Usuario](https://claude.ai/chat/RF_RNF_HU_STAQ.md)](./RF_RNF_HU_STAQ.md) | Detalle completo de los 19 RF, 25 RNF, 18 historias de usuario y matriz de trazabilidad. |
+| 5 | [[Especificación de Casos de Uso](https://claude.ai/chat/Especificacion_Casos_Uso_STAQ.md)](./Especificacion_Casos_Uso_STAQ.md) | Especificación detallada de los 19 casos de uso (CU-001 al CU-019) con flujos, excepciones y criterios de aceptación. |
+| 6 | [[CU-001 Caso de Uso Específico](https://claude.ai/chat/CU001_Registro_Clasificacion_STAQ.md)](./CU001_Registro_Clasificacion_STAQ.md) | Especificación completa del caso de uso principal: registro y clasificación de casos A&G. |
+| 7 | [[Seguridad, Privacidad y Operación](https://claude.ai/chat/Seguridad_Privacidad_Operacion_STAQ.md)](./Seguridad_Privacidad_Operacion_STAQ.md) | Requisitos de seguridad, gestión de datos personales, roles y permisos, auditoría, cumplimiento normativo, ambientes y soporte. |
 
 ---
 

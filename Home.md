@@ -1,96 +1,199 @@
-<div align="center">
-
-# STAQ - Sistema de Triaje Inteligente de A&G
+# STAQ — Sistema de Triaje Inteligente de A&G
 
 **Documentación principal del proyecto**
-
-</div>
-
----
-
-## Descripción general
-
-STAQ (Sistema de Triaje Inteligente de Apelaciones, Quejas y Reclamaciones) es una solución de software orientada a mejorar el proceso inicial de gestión de casos dentro de una aseguradora de salud.
-
-El sistema permite organizar la recepción, clasificación y seguimiento inicial de apelaciones, quejas y reclamaciones que ingresan desde diferentes canales.
-
-Actualmente, este proceso presenta actividades manuales, información distribuida en distintos sistemas y poca automatización, lo que genera retrasos, reprocesos y dificultad para realizar seguimiento.
-
-El objetivo principal de STAQ es facilitar el trabajo de los usuarios mediante una clasificación más ordenada, detección de casos relacionados y mayor trazabilidad del proceso.
+HealthFirst Assurance Group / Cognizant · Dirección de Operaciones A&G
 
 ---
 
-## Problema identificado
-
-La gestión actual de casos A&G depende de procesos manuales donde los analistas deben revisar información en diferentes fuentes antes de clasificar cada caso.
-
-Esto ocasiona:
-
-- Mayor tiempo en la clasificación inicial.
-- Duplicidad de información.
-- Errores en la asignación de casos.
-- Reprocesos por clasificación incorrecta.
-- Dificultad para consultar el historial de cambios.
-- Menor visibilidad del estado de los casos.
+| Campo | Valor |
+|-------|-------|
+| **Proyecto** | STAQ — Sistema de Triaje Inteligente de A&G |
+| **Versión** | 1.1 |
+| **Fecha** | 01/06/2026 |
+| **Responsable (BA)** | Josué Pardo y Anthony Romero |
+| **Patrocinador** | Dirección de Operaciones A&G — HealthFirst Assurance Group |
+| **Proveedor tecnológico** | Cognizant |
+| **Estado** | Borrador |
+| **Clasificación** | Confidencial |
 
 ---
 
-## Objetivo del sistema
+---
 
-El sistema busca optimizar el proceso inicial de triaje de casos A&G mediante una plataforma que permita:
+## 1. Descripción general
 
-- Registrar casos provenientes de diferentes canales.
-- Centralizar la información necesaria para el análisis.
-- Apoyar la clasificación inicial de casos.
-- Detectar posibles duplicidades.
-- Facilitar la asignación al área correspondiente.
-- Permitir seguimiento y control del estado del caso.
-- Mantener trazabilidad de las acciones realizadas.
+**STAQ** (Sistema de Triaje Inteligente de Apelaciones, Quejas y Reclamaciones) es una plataforma web interna desarrollada por Cognizant para HealthFirst Assurance Group, orientada a optimizar el proceso inicial de gestión de casos A&G dentro de la aseguradora de salud.
+
+El sistema integra automáticamente información desde múltiples fuentes internas (Core de Pólizas, Sistema EHR, correo institucional), apoya la clasificación preliminar mediante reglas de negocio y procesamiento de lenguaje natural (NLP), detecta duplicidades y facilita la derivación inicial al área o especialista correspondiente, todo con trazabilidad completa y auditable.
+
+Actualmente, el proceso de triaje depende de actividades manuales, información dispersa en sistemas heterogéneos y criterios individuales de clasificación, lo que genera retrasos sistemáticos, reprocesos, riesgo regulatorio y dificultad para realizar auditorías internas. STAQ resuelve estos problemas centralizando el proceso en una sola plataforma con automatización asistida y visibilidad operativa en tiempo real.
+
+> El nombre **STAQ** hace referencia al proceso de triaje inteligente: clasificación ordenada, trazable y asistida por tecnología para la gestión de Apelaciones, Quejas y Reclamaciones.
 
 ---
 
-## Usuarios principales
+## 2. Problema identificado
 
-| Usuario | Descripción |
-|---------|-------------|
-| **Analista de triaje** | Usuario encargado de revisar, clasificar y derivar casos A&G. |
-| **Supervisor operativo** | Realiza seguimiento de casos y controla tiempos de atención. |
-| **Equipo de calidad y cumplimiento** | Consulta información para auditorías y control del proceso. |
-| **Administrador** | Gestiona usuarios, permisos y configuraciones generales. |
+La gestión actual de casos A&G en HealthFirst Assurance Group depende de procesos manuales donde los analistas revisan información en múltiples sistemas antes de poder clasificar cada caso. Esta forma de trabajo genera los siguientes problemas operativos:
 
----
-
-## Alcance general
-
-### Incluye
-
-- Registro de apelaciones, quejas y reclamaciones.
-- Clasificación inicial de casos.
-- Seguimiento del estado del caso.
-- Identificación de casos duplicados.
-- Historial y trazabilidad.
-- Gestión de usuarios y permisos.
-
-### No incluye
-
-- Resolución definitiva de reclamaciones.
-- Procesos financieros o pagos.
-- Facturación.
-- Decisiones clínicas finales.
-- Procesos externos posteriores al triaje.
+| Problema | Impacto |
+|----------|---------|
+| Mayor tiempo en la clasificación inicial por recolección manual de datos | Incumplimiento de SLAs regulatorios y mayor costo operativo |
+| Información dispersa en Core Pólizas, EHR y correo sin vista consolidada | Decisiones de triaje con datos incompletos o desactualizados |
+| Clasificación subjetiva y variable entre analistas sin criterios estandarizados | Reprocesos, rebotes y reasignaciones constantes |
+| Detección manual de duplicados dependiente de la memoria del analista | Registros redundantes que consumen recursos sin aportar valor |
+| Sin visibilidad en tiempo real del estado de los casos para supervisores | Imposibilidad de actuar preventivamente antes de vencer un SLA |
+| Reconstrucción manual del historial para auditorías | Alto esfuerzo operativo y riesgo de evidencia incompleta ante entes reguladores |
+| Sin monitoreo proactivo de SLAs | Los incumplimientos se detectan cuando ya ocurrieron, generando sanciones |
 
 ---
 
-## Documentación de la Wiki
+## 3. Visión del producto
 
-La documentación del proyecto se divide en:
+> *Para los analistas de triaje, supervisores y directivos de operaciones de HealthFirst Assurance Group, que requieren gestionar de forma eficiente y trazable un volumen elevado de A&G, el **STAQ** es una plataforma web interna de gestión de casos que integra automáticamente información multicanal, apoya la clasificación preliminar con reglas y NLP, detecta duplicidades y facilita la derivación inicial con trazabilidad completa.*
+>
+> *A diferencia del proceso actual basado en revisión manual de sistemas dispersos, el STAQ estandariza y acelera el triaje, libera al personal especializado para tareas de mayor valor agregado y proporciona la visibilidad operativa necesaria para cumplir compromisos regulatorios y de servicio.*
 
-1. Visión del Producto
-2. Requisitos del Sistema
-3. Actores y Usuarios
-4. Requisitos Funcionales
-5. Requisitos No Funcionales
-6. Diagramas de Caso de Uso
-7. Caso de Uso Específico
-8. Seguridad y Cumplimiento
-9. Validación del Sistema
+---
+
+## 4. Objetivos del sistema
+
+El sistema STAQ busca alcanzar los siguientes objetivos de negocio medibles:
+
+| Código | Objetivo | Métrica | Plazo |
+|--------|----------|---------|-------|
+| **OB-01** | Reducir el tiempo de triaje inicial en al menos un 50% respecto al proceso actual. | Tiempo promedio de triaje inferior a la línea base pre-lanzamiento. | 3 meses post-lanzamiento |
+| **OB-02** | Alcanzar una tasa de clasificación correcta igual o superior al 90%. | Porcentaje de casos sin reclasificación posterior, validado por muestra mensual. | 6 meses post-lanzamiento |
+| **OB-03** | Detectar automáticamente el 85% o más de casos duplicados al registro. | Tasa de detección validada por revisión de muestra mensual. | 3 meses post-lanzamiento |
+| **OB-04** | Reducir en 40% los reprocesos por errores de triaje. | Número de reasignaciones por error de clasificación en el sistema. | 6 meses post-lanzamiento |
+| **OB-05** | Proveer visibilidad en tiempo real para el 100% de supervisores. | Uso del panel de seguimiento por al menos el 90% de supervisores en el primer mes. | 1 mes post-lanzamiento |
+| **OB-06** | Garantizar trazabilidad completa para auditorías sin esfuerzo manual adicional. | Cero observaciones por falta de evidencia en la primera auditoría interna. | 12 meses post-lanzamiento |
+
+Para lograrlo, el sistema permite:
+
+- Registrar casos desde múltiples canales con información parcial o completa.
+- Consolidar automáticamente datos de afiliados, pólizas e historial clínico.
+- Clasificar preliminarmente los casos con apoyo de reglas y NLP.
+- Detectar y vincular casos duplicados o relacionados al momento del registro.
+- Derivar casos al área o especialista correcto con criterios objetivos.
+- Monitorear el estado de los casos y gestionar alertas preventivas de SLA.
+- Mantener un Audit Trail inmutable de todas las acciones y decisiones.
+
+---
+
+## 5. Diagrama de contexto
+
+El diagrama de contexto muestra el sistema STAQ como una unidad y sus interacciones con los actores externos e internos que lo rodean.
+
+### Imagen del diagrama
+
+> Insertar aquí el diagrama de contexto del sistema STAQ.
+
+```
+[Pegar imagen del diagrama de contexto aquí]
+```
+
+### Descripción de las interacciones
+
+| Actor externo / sistema | Tipo de interacción | Dirección |
+|------------------------|---------------------|:---------:|
+| **Analista de Triaje** | Registra, clasifica y deriva casos A&G. Consulta expedientes y valida clasificaciones. | Bidireccional |
+| **Supervisor Operativo** | Monitorea el tablero operativo, gestiona alertas de SLA y reasigna casos. | Bidireccional |
+| **Director Médico** | Valida clasificaciones clínicas complejas y revisa adjuntos médicos. | Bidireccional |
+| **Equipo de Calidad** | Consulta historial de cambios y exporta trazas de auditoría. | Entrada al sistema |
+| **Administrador** | Gestiona usuarios, roles, reglas de clasificación y SLAs. | Bidireccional |
+| **Core Pólizas** | Provee datos de afiliados, pólizas, coberturas y exclusiones. | Entrada al sistema |
+| **Sistema EHR** | Provee historial médico, diagnósticos y notas clínicas del afiliado. | Entrada al sistema |
+| **LDAP / Active Directory** | Gestiona autenticación centralizada y asignación de roles. | Bidireccional |
+| **Correo institucional (Exchange)** | Fuente de ingesta automática de casos recibidos por correo. | Entrada al sistema |
+| **Ente Regulador de Salud** | Define los SLAs obligatorios y recibe evidencia de cumplimiento. | Salida del sistema |
+| **Afiliados y Proveedores** | Origen de los casos A&G recibidos por múltiples canales. | Entrada al sistema |
+
+---
+
+## 6. Usuarios principales
+
+| Usuario | Rol en el sistema | Frecuencia de uso |
+|---------|-------------------|:-----------------:|
+| **Analista de Triaje** | Usuario operativo principal. Registra, clasifica, valida y deriva los casos A&G diariamente. | Alta — uso diario intensivo |
+| **Supervisor Operativo** | Monitorea el proceso, controla tiempos de atención y gestiona alertas de SLA. | Alta — uso diario |
+| **Director Médico** | Valida clasificaciones de apelaciones clínicas complejas escaladas por el sistema. | Media — según volumen clínico |
+| **Equipo de Calidad** | Consulta historial de cambios y exporta trazas para auditorías regulatorias. | Media — uso por muestreo |
+| **Administrador** | Gestiona usuarios, roles, reglas de clasificación y SLAs del sistema. | Media — según necesidad operativa |
+
+---
+
+## 7. Alcance general
+
+### Dentro del alcance
+
+| Capacidad | Descripción |
+|-----------|-------------|
+| Recepción multicanal | Registro de casos desde portal, correo, teléfono y formulario físico. |
+| Consolidación de información | Integración automática desde Core Pólizas, EHR y gestión documental. |
+| Clasificación preliminar | Clasificación asistida por reglas y NLP con nivel de confiabilidad. |
+| Detección de duplicidades | Identificación automática de casos duplicados o relacionados al registro. |
+| Derivación contextual | Asignación al área o especialista según tipo, prioridad y carga operativa. |
+| Seguimiento y alertas de SLA | Monitoreo proactivo de tiempos regulatorios con alertas preventivas. |
+| Trazabilidad y auditoría | Audit Trail inmutable de todas las acciones y decisiones sobre los casos. |
+| Gestión de acceso y seguridad | Control de acceso por perfil (RBAC), SSO con LDAP/AD y cifrado de datos. |
+| Configuración sin código | Actualización de reglas y SLAs por administrador funcional. |
+
+### Fuera del alcance
+
+| Elemento excluido | Justificación |
+|-------------------|---------------|
+| Resolución definitiva de apelaciones y reclamaciones | El proyecto cubre únicamente la fase de triaje e inicio de gestión. |
+| Procesos financieros y pagos | Corresponde a sistemas financieros existentes de la aseguradora. |
+| Facturación médica | Fuera del dominio de la gestión A&G. |
+| Decisiones clínicas finales | Responsabilidad del equipo médico externo al sistema. |
+| Portales de autoatención para afiliados | No contemplado en el alcance acordado con el patrocinador. |
+| Migración de expedientes históricos | Requiere proyecto independiente de gestión de datos. |
+| Reportería estratégica avanzada (BI) | Alcance futuro pendiente de aprobación. |
+
+---
+
+## 8. Arquitectura de alto nivel
+
+STAQ es una aplicación web interna que opera sobre la infraestructura corporativa de HealthFirst Assurance Group. Se integra con los sistemas existentes mediante APIs y conectores definidos por el equipo de TI interno.
+
+| Componente | Descripción |
+|------------|-------------|
+| **Interfaz web** | Aplicación web accesible desde Chrome, Firefox y Edge sin instalación adicional. Resolución mínima 1366×768 px. |
+| **Motor de clasificación** | Componente interno que evalúa reglas de negocio y NLP para asignar categoría, subcategoría, prioridad y nivel de confiabilidad a los casos. |
+| **Motor de detección de duplicados** | Componente que calcula similitud semántica para identificar casos duplicados o relacionados al momento del registro. |
+| **Motor de alertas de SLA** | Componente que monitorea vencimientos de SLA y genera alertas preventivas para el supervisor operativo. |
+| **Worker de integración** | Proceso automatizado que consolida datos desde Core Pólizas y Sistema EHR al registrar o actualizar un caso. |
+| **DB Auditoría Inmutable** | Repositorio de registro cronológico e inmutable de todas las acciones auditables del sistema. |
+| **Capa de integraciones** | Conectores con Core Pólizas (API REST), Sistema EHR (SOAP/REST), LDAP/AD (LDAP) y Correo Exchange (IMAP). |
+| **Seguridad** | Autenticación SSO con LDAP/AD, control de acceso RBAC, cifrado TLS v1.3 en tránsito y cifrado en reposo de datos sensibles. |
+
+### Restricciones técnicas principales
+
+| ID | Restricción |
+|----|-------------|
+| **R-01** | Accesible desde Chrome, Firefox y Edge sin instalación adicional. |
+| **R-02** | Cumplimiento HIPAA / LOPDP: cifrado en tránsito y reposo, control de acceso y auditoría. |
+| **R-03** | Integración con sistemas internos vía APIs definidas por TI de la aseguradora. |
+| **R-04** | Sin almacenamiento de datos sensibles fuera del perímetro controlado. |
+| **R-07** | Reglas y SLAs actualizables por administrador funcional sin modificar código fuente. |
+
+---
+
+## 9. Documentación de la wiki
+
+La documentación del proyecto STAQ está organizada en las siguientes páginas:
+
+| N.° | Página | Descripción |
+|-----|--------|-------------|
+| 1 | [Visión del Producto](./Vision_Producto_STAQ.md) | Situación actual, declaración del problema, objetivos de negocio, stakeholders, características principales, restricciones, riesgos y criterios de éxito. |
+| 2 | [Requisitos del Sistema](./Requisitos_Sistema_STAQ.md) | Requisitos funcionales, no funcionales, de datos, de interfaz, reglas de negocio, requisitos de seguridad y operación. |
+| 3 | [Actores y Usuarios](./Actores_Usuarios_STAQ.md) | Registro de interesados, actores del sistema, clases de usuarios, perfiles, necesidades y matriz RACI. |
+| 4 | [Requisitos Funcionales e Historias de Usuario](./RF_RNF_HU_STAQ.md) | Detalle completo de los 19 RF, 25 RNF, 18 historias de usuario y matriz de trazabilidad. |
+| 5 | [Especificación de Casos de Uso](./Especificacion_Casos_Uso_STAQ.md) | Especificación detallada de los 19 casos de uso (CU-001 al CU-019) con flujos, excepciones y criterios de aceptación. |
+| 6 | [CU-001 Caso de Uso Específico](./CU001_Registro_Clasificacion_STAQ.md) | Especificación completa del caso de uso principal: registro y clasificación de casos A&G. |
+| 7 | [Seguridad, Privacidad y Operación](./Seguridad_Privacidad_Operacion_STAQ.md) | Requisitos de seguridad, gestión de datos personales, roles y permisos, auditoría, cumplimiento normativo, ambientes y soporte. |
+
+---
+
+> **Estándares de referencia:** IEEE Std 830-1998 · ISO/IEC/IEEE 29148:2018 · ISO/IEC 25010:2023 · BABOK v3 (IIBA, 2015) · Wiegers & Beatty (2013) · Gottesdiener (2005)

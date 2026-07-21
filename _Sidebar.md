@@ -22,3 +22,4 @@
 * **[05 - Seguridad Privacidad y Operación](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/05-‐-Seguridad-Privacidad-y-Operación)**
 * **[08 - Validación y Criterios de Aceptación](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/08-‐-Validación-y-Criterios-de-Aceptación)**
 * **[09 - Conclusiones del Proyecto](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/09-‐-Conclusiones-del-Proyecto)**
+* **[10 - Especificación de épicas, historias de usuario](https://github.com/AnthonyJoelRY/INGENIERIA-DE-REQUISITOS-ASEGURADORA/wiki/10-‐-Especificación-de-épicas,-historias-de-usuario)**
